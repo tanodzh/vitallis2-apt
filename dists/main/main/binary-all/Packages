@@ -7,12 +7,12 @@ Maintainer: vitallis2 <python3-vitallis2-connector@localhost>
 Depends: python3
 Breaks: vitallis2-nvidia (<< 0.2.0)
 Replaces: vitallis2-nvidia (<< 0.2.0)
-Filename: main/binary-all/python3-vitallis2-connector_1.0.0_all.deb
-Size: 5172
-MD5sum: 4460adf9a6bdf141002c0ede569df419
-SHA1: 725405f1a906cb4096c39a3f713f99522c4e11a2
-SHA256: b0dc27077f4fa9bd69e918a865b4a8310f104092ad5fab0919ad143cfecee834
-SHA512: d75e79271a4ca5dd1685b6edd6e0d73851c66a040477778ead045b12d29411f30cb73ecdbcfb17fe39e5bab2670de6a9def25cdb9045727ac765f239e43a989c
+Filename: pool/main/python3-vitallis2-connector_1.0.0_all.deb
+Size: 5168
+MD5sum: bc472a2d6c418512760fe96d3a19ec1b
+SHA1: 7498e4126b7b935db49db4b361434e10776405ca
+SHA256: 03b67ad2c5a5fa27b223fee54f14f3ffee6be6dfba967d162878704fa6efa468
+SHA512: c9612aa2e5d4b7a2461a8c32dc63a9d2a38ef678fdb863f061824f9749c2c1f595d1d9b316bcbb995324aaaeb855f3356df6d6fdbe483963117de558cdeef1a3
 Description: shared library of the vitallis2 connectors
  The machinery every vitallis2 connector runs on: the emitters list, the TCP
  connections to the emitters' buses, the 5 s retry, the poll loop, the
@@ -22,17 +22,17 @@ Description: shared library of the vitallis2 connectors
 
 Package: vitallis2-lmsensors
 Architecture: all
-Version: 2.0
+Version: 2.0.1
 Priority: optional
 Section: utils
 Maintainer: vitallis2 <vitallis2-lmsensors@localhost>
 Depends: python3, lm-sensors, python3-vitallis2-connector (>= 1.0.0), python3-vitallis2-connector (<< 2)
-Filename: main/binary-all/vitallis2-lmsensors_2.0_all.deb
-Size: 4948
-MD5sum: 29f2619bd9084a044e0d6c5d61082c30
-SHA1: d40bbf0369bf5ece362ca1fc30ef877b22d4d9ed
-SHA256: 73fdb3edf8613563a3390f1076db845a1d259e90ed293aaec71522440b02d276
-SHA512: 0e207c4f898bb9dc2eba1169445387969b954b032324b1ff3f386f0937334570b17831edfdb63fa7170a9ed1f1a8d4c7ea496541b3ded81b24d7af1acb8e8218
+Filename: pool/main/vitallis2-lmsensors_2.0.1_all.deb
+Size: 4936
+MD5sum: 64a2b70dfd70ef9809bc28fbdfbbebc1
+SHA1: 195289b17c4430e5094cec0b6e6fa750b4ff1ca1
+SHA256: 30ad9e076ab6080ed9447a965551b97516c2f91dbca66f59a4fa2a99c6196936
+SHA512: 9a20f7e7d4f8c9335b71864db5b258f8ed73609a64428045cac9a20d69c1c06f5fade28cb29006395e85ade71da2936373b6b4b6ef270e0093ce18640b433d4c
 Description: vitallis2 connector for lm-sensors
  Runs sensors -j every second and sends every reading of every chip
  (temperatures, fans, voltages, power, ...) to each configured vitallis2
@@ -43,18 +43,18 @@ Description: vitallis2 connector for lm-sensors
 
 Package: vitallis2-nut
 Architecture: all
-Version: 2.0
+Version: 2.0.1
 Priority: optional
 Section: utils
 Maintainer: vitallis2 <vitallis2-nut@localhost>
 Depends: python3, python3-vitallis2-connector (>= 1.0.0), python3-vitallis2-connector (<< 2)
 Suggests: nut-server
-Filename: main/binary-all/vitallis2-nut_2.0_all.deb
-Size: 6280
-MD5sum: 890dda18ec74ae3ba4fe10d9a11e640a
-SHA1: 2dda23548954d6c9cd9ebdcdf927c8ba8291a4be
-SHA256: fced22b27acd44a427e3799928e45c9ffcb6f190b10ca4941065ad249aee87a4
-SHA512: ee6077cfac7c7566e6e9670d2fbbce6ed97bee7ec89cd5e09a9762e9a10e53b736d8a33897c3764f62223eb23ef7586f60ea2ba094297d11c7f923167dfd8d5d
+Filename: pool/main/vitallis2-nut_2.0.1_all.deb
+Size: 6286
+MD5sum: c23729bf37811c4e6c93a98003cb42bc
+SHA1: aaece5187ea09c54070747f9e96cfea4e5bd9a8a
+SHA256: cc42f4e7792cf369a8be6f6e18f844b26492b4a8a77be8ec50352e387e76c123
+SHA512: f6d3ad5e60ecdc002fd45a085e6fa625b506dadeca54a3e96ef19d527b398dd4934942c92e04cc89d305c106666816cb7f9ccc3cdc6c165bdf4302393ce3ed63
 Description: vitallis2 connector for NUT (Network UPS Tools)
  Asks NUT's upsd (127.0.0.1:3493) every second for its UPSes and sends
  each one's status, power and numeric variables (battery charge and
@@ -68,17 +68,17 @@ Description: vitallis2 connector for NUT (Network UPS Tools)
 
 Package: vitallis2-nvidia
 Architecture: all
-Version: 2.0
+Version: 2.0.1
 Priority: optional
 Section: utils
 Maintainer: vitallis2 <vitallis2-nvidia@localhost>
 Depends: python3, python3-vitallis2-connector (>= 1.0.0), python3-vitallis2-connector (<< 2)
-Filename: main/binary-all/vitallis2-nvidia_2.0_all.deb
-Size: 4402
-MD5sum: cc3cc98d45955ea6489524428228cd46
-SHA1: c2b284bea40b7c88411cf20c6b2bd0d1129111ee
-SHA256: cc2fd683131f6107cf30c55fae160df1b9249e6737d557880786b793dd8e4f96
-SHA512: 1cc45b62b4e790c599bdbbf67b4898bb1b118059171f3d92c7e00ef678cdb60aa52cc4d63001e99b142e7021c87c77399f2e022b79ac60d6a1a361de06a3613f
+Filename: pool/main/vitallis2-nvidia_2.0.1_all.deb
+Size: 4410
+MD5sum: 7d7d32a353447db9fe55e75c133a7e8e
+SHA1: 57492fbfd515509db38e8a7d9913d2a4917250fb
+SHA256: ba0b230be8f6c8b0c43082e611196332ecd6e9580c23811d07e4c1a1558752c6
+SHA512: cc10a32d37a6c2bcb705d54f8e80e38f3442e022dc9172acf25feffbac082c1ce3c93dca3a919e5a582a10f8cb76ea4188ffd21eac1a0f19c138e159f0e1a71f
 Description: vitallis2 connector for NVIDIA GPUs
  Reads the NVIDIA GPUs (utilization, memory, temperature, power) via NVML
  and sends one snapshot to each configured vitallis2 emitter every 0.5 s,
@@ -89,17 +89,17 @@ Description: vitallis2 connector for NVIDIA GPUs
 
 Package: vitallis2-ollama
 Architecture: all
-Version: 2.0
+Version: 2.0.1
 Priority: optional
 Section: utils
 Maintainer: vitallis2 <vitallis2-ollama@localhost>
 Depends: python3, python3-vitallis2-connector (>= 1.0.0), python3-vitallis2-connector (<< 2)
-Filename: main/binary-all/vitallis2-ollama_2.0_all.deb
-Size: 7590
-MD5sum: 29f10953c486a039896105e65d199c53
-SHA1: cc404fbc086d1586480327ac044cf372a8775b14
-SHA256: 284e5d745f9b97ae8a01cdc8c9d674a29206489336d27740faf767c5d278e81d
-SHA512: 8c5c2c7fca9013ebc7054e61690df9289aae26410a5893e4cd379d940fec797d2a66531dfa5c0db49145953aa4af2d5dfa56debb39e3f39e8748895cf9b5d854
+Filename: pool/main/vitallis2-ollama_2.0.1_all.deb
+Size: 7584
+MD5sum: a0c1cdbb816328234a81b09344bfd764
+SHA1: da0e1a18443c31e11de6bff4f1f96383e2340535
+SHA256: 4593b3da18a038e83bdc253d81077b678b7d225ae432aa8eceb2c2a7fecd6d32
+SHA512: 4c6c94f2ae422349629ccb0d9e0f3d232d3b21313331925f9319481f9728f993d0ab65fd5117a1ea154555e1ce3dcb5542fe2217f2b20321d0a5ade6be3ba36e
 Description: vitallis2 connector for Ollama models
  Reports the Ollama model on each GPU (name, context, VRAM, size, expiry,
  parameters and quantization) from the Ollama API, llama-server /slots and
@@ -113,17 +113,17 @@ Description: vitallis2 connector for Ollama models
 
 Package: vitallis2
 Architecture: all
-Version: 2.0
+Version: 2.0.1
 Priority: optional
 Section: utils
 Maintainer: vitallis2 <vitallis2@localhost>
 Depends: python3, python3-fastapi, python3-uvicorn
-Filename: main/binary-all/vitallis2_2.0_all.deb
-Size: 54298
-MD5sum: dc624e47328d69dda568a151e6a87db6
-SHA1: d3b4a6a42aec1acc8a65192ad9b6176c7fec1afe
-SHA256: cba71617902a7fb941bf6d98cb74db999e0c9f5b391c739cdd11a79b0fb1406a
-SHA512: d8bdaa1140b9a042cec96a14fdbd5f31e899e703a52be9e3aca316f7111895b3528a0b25d12d66d5e23f493e2a93cf854e7ba0c465d85eafe9b8887549ee38e6
+Filename: pool/main/vitallis2_2.0.1_all.deb
+Size: 54326
+MD5sum: a379d79786473334ec2eb9b17c17e214
+SHA1: 140322a3c22c5bdf7df20bef04d8a3486ee0f7b2
+SHA256: f6c8374f0e21708b8770daf0778b5a7cfded97cf02d8951d4b2d80d8a142db75
+SHA512: f1edbf0eb7a9e2e23440d93af14d59edead3faff3416ef50ae45bc7297fc2a17b73e8e91ce09d17dec53eaab128611afe6c97bc3d10f0ed1fac63b5fad04d180
 Description: vitallis2 emitter: live GPU and model-server monitor
   vitallis2 is a live web dashboard for GPUs and the model servers
   running on them. This package is the emitter and its web UI: it
