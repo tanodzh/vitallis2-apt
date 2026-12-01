@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>vitallis2 apt repository</title>
+</head>
+<body>
+  <h1>vitallis2 apt repository</h1>
+  <p>For a box, not a browser:</p>
+  <pre>curl -fsSL https://tanodzh.github.io/vitallis2-apt/keyring.asc -o /etc/apt/keyrings/vitallis2.asc
+echo "deb [signed-by=/etc/apt/keyrings/vitallis2.asc] https://tanodzh.github.io/vitallis2-apt/ main main" &gt; /etc/apt/sources.list.d/vitallis2.list
+apt-get update
+apt-get install vitallis2</pre>
+</body>
+</html>

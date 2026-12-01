@@ -1,0 +1,27 @@
+Architectures: all
+Codename: main
+Components: main
+Date: Tue, 01 Dec 2026 21:22:22 +0000
+Label: vitallis2
+Origin: vitallis2
+Suite: main
+MD5Sum:
+ 86edbdd5ec836d5e910685323372390f              136 Release
+ cd3e0be7984264079005a5a3ca4bfe11             6208 main/binary-all/Packages
+ c29db6aa88fe6535940e2c5cab23a5a2             2584 main/binary-all/Packages.gz
+ 134ecbbf7bed6cee144bf4bd034f5800             2588 main/binary-all/Packages.xz
+SHA1:
+ ae1d68962630c6375bca34f7be404aeb28dff6ae              136 Release
+ 29339e0e1b7015a3dcc32e5dbc3b48b23f54b101             6208 main/binary-all/Packages
+ 31f464a936a403216c332bebc5e0ebeff68ca751             2584 main/binary-all/Packages.gz
+ 538a9879579df61df7bcc4487aad365cfb24d124             2588 main/binary-all/Packages.xz
+SHA256:
+ b9fa5cb63fde3dbb703acba6d85d06a7f371fef34ea0d0fb403b72e401db6aba              136 Release
+ 07a2fa05e1943c827c40aad33e4b1febf7b91b049bf8dd78e9b4c3cf02fc438d             6208 main/binary-all/Packages
+ 7b695977a479a0b3fdc397701f5bc96e861d19d72331c781de8fa34b42b34204             2584 main/binary-all/Packages.gz
+ 7a13c2b14f1a21acff940d4aa8483c9892ad30afd2816b361f271668e4934dbf             2588 main/binary-all/Packages.xz
+SHA512:
+ bcb386a414fb94e6fbda9188fd83338f45235322b37e7b2837937f68a6e6037f260130a037a2bcd1d81b388aaf604e302950afb78360801f7239feb81eebeaef              136 Release
+ 7e0c71fca130af9f791f6e08c32e93ef59d17320bcb8858c889a0dc71a255c7493ed295a7e33202d221c44f4eadd57edc2406cff83491888186df477c10125aa             6208 main/binary-all/Packages
+ 1a7da77bfebba94be27bd6940ac8efcc23270f2d50b56d5db98242ed3c719d864f2e0cf44cdb6f76343211880eecdd7843f502b3391bcb963dc8bcd63617fd6f             2584 main/binary-all/Packages.gz
+ c51bae663cc48bdef46f6ddb70729620d09a390a7051f002fa1b5b4c0fad2227cf84a5c69e1e9de65a44a72335be19a3252fddce5e61c6654dcf3145e545bf60             2588 main/binary-all/Packages.xz
